@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>le3o9 — Free-to-Play Social Casino</title>
-  <meta name="description" content="le3o9 is a free-to-play social casino. Spin slots, play table games and collect daily coin bonuses — no real money, just fun." />
+  <title>le3o9 — Free-to-Play Fruit Arcade</title>
+  <meta name="description" content="le3o9 is a free-to-play fruit arcade. Play juicy fruit games, solve puzzles and collect free daily coins — no real money, just fun." />
   <meta name="theme-color" content="#0b1410" />
-  <meta property="og:title" content="le3o9 — Free-to-Play Social Casino" />
-  <meta property="og:description" content="Spin, win virtual coins and play with friends. 100% free. No real-money gambling." />
+  <meta property="og:title" content="le3o9 — Free-to-Play Fruit Arcade" />
+  <meta property="og:description" content="Play, win virtual coins and play with friends. 100% free. No real money involved." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,7 +22,7 @@
     <div class="age-card">
       <div class="age-logo">🍋</div>
       <h2 id="ageTitle">Welcome to le3o9</h2>
-      <p>This is a free-to-play social casino for adults. You must be <strong>18 or older</strong> to enter.</p>
+      <p>This is a free-to-play game site for adults. You must be <strong>18 or older</strong> to enter.</p>
       <div class="age-actions">
         <button class="btn btn-primary" id="ageYes">I'm 18 or older</button>
         <button class="btn btn-ghost" id="ageNo">I'm under 18</button>
@@ -40,8 +40,8 @@
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Main">
         <a href="#games">Games</a>
-        <a href="#play">Try a Spin</a>
-        <a href="#bonuses">Bonuses</a>
+        <a href="#play">Play Now</a>
+        <a href="#rewards">Rewards</a>
         <a href="#how">How It Works</a>
         <a href="#faq">FAQ</a>
       </nav>
@@ -68,47 +68,47 @@
       <div class="container hero-inner">
         <div class="hero-copy">
           <span class="pill">🎁 New players get <strong>1,000,000 free coins</strong></span>
-          <h1>Squeeze the fun out of <span class="hl">every spin.</span></h1>
-          <p class="lead">le3o9 is a free-to-play social casino. Spin juicy slots, take a seat at the tables and climb the leaderboards with friends — all with virtual coins and zero real-money risk.</p>
+          <h1>Squeeze the fun out of <span class="hl">every play.</span></h1>
+          <p class="lead">le3o9 is a free-to-play fruit arcade. Play juicy fruit games, solve puzzles and climb the leaderboards with friends — all with virtual coins and no real money involved.</p>
           <div class="hero-actions">
             <a href="#signup" class="btn btn-primary btn-lg">Claim Free Coins</a>
             <a href="#games" class="btn btn-ghost btn-lg">Browse Games →</a>
           </div>
           <ul class="hero-stats">
             <li><strong>60+</strong><span>Games</span></li>
-            <li><strong>24/7</strong><span>Free Bonuses</span></li>
+            <li><strong>24/7</strong><span>Free Rewards</span></li>
             <li><strong>$0</strong><span>Ever Required</span></li>
           </ul>
         </div>
         <div class="hero-visual" id="play">
-          <div class="slot" aria-live="polite">
-            <div class="slot-top">
-              <div class="slot-stat"><span>Balance</span><strong id="balance">🪙 5,000</strong></div>
-              <div class="slot-stat"><span>Bet</span>
-                <div class="bet">
-                  <button id="betDown" aria-label="Decrease bet">−</button>
-                  <strong id="bet">100</strong>
-                  <button id="betUp" aria-label="Increase bet">+</button>
+          <div class="machine" aria-live="polite">
+            <div class="machine-top">
+              <div class="machine-stat"><span>Balance</span><strong id="balance">🪙 5,000</strong></div>
+              <div class="machine-stat"><span>Per Play</span>
+                <div class="per-play">
+                  <button id="stepDown" aria-label="Decrease coins per play">−</button>
+                  <strong id="perPlay">100</strong>
+                  <button id="stepUp" aria-label="Increase coins per play">+</button>
                 </div>
               </div>
             </div>
-            <div class="reels">
-              <div class="reel"><div class="strip-reel" id="r0"></div></div>
-              <div class="reel"><div class="strip-reel" id="r1"></div></div>
-              <div class="reel"><div class="strip-reel" id="r2"></div></div>
+            <div class="tiles">
+              <div class="tile"><div class="tile-strip" id="r0"></div></div>
+              <div class="tile"><div class="tile-strip" id="r1"></div></div>
+              <div class="tile"><div class="tile-strip" id="r2"></div></div>
               <div class="payline" aria-hidden="true"></div>
             </div>
-            <div class="slot-msg" id="slotMsg">Press SPIN to play free</div>
-            <button class="btn btn-primary btn-lg spin-btn" id="spinBtn">SPIN</button>
+            <div class="machine-msg" id="machineMsg">Press PLAY to start</div>
+            <button class="btn btn-primary btn-lg play-btn" id="playBtn">PLAY</button>
             <button class="refill" id="refill" hidden>Out of coins? Grab 5,000 free 🎁</button>
-            <ul class="paytable" aria-label="Paytable">
+            <ul class="score-list" aria-label="Scoring">
               <li><span>🍋🍋🍋</span><b>×50</b></li>
               <li><span>💎💎💎</span><b>×25</b></li>
               <li><span>7️⃣7️⃣7️⃣</span><b>×15</b></li>
               <li><span>Any 3</span><b>×8</b></li>
               <li><span>Any 2</span><b>×2</b></li>
             </ul>
-            <small class="slot-note">Virtual coins only. No cash value.</small>
+            <small class="machine-note">Virtual coins only. No cash value.</small>
           </div>
         </div>
       </div>
@@ -118,7 +118,7 @@
     <section class="strip">
       <div class="container strip-inner">
         <span>✅ 100% Free to Play</span>
-        <span>🔒 No Real-Money Gambling</span>
+        <span>🔒 No Real Money Involved</span>
         <span>📱 Play on Any Device</span>
         <span>🎉 New Games Every Month</span>
       </div>
@@ -130,62 +130,62 @@
         <div class="section-head">
           <span class="eyebrow">Game Lobby</span>
           <h2>Pick your flavour</h2>
-          <p>From zesty slots to classic tables — every game is free and runs on virtual coins.</p>
+          <p>From zesty fruit games to brain-teasing puzzles — every game is free and runs on virtual coins.</p>
         </div>
         <div class="filters" role="tablist" aria-label="Filter games">
-          <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="chip" data-filter="slots" role="tab" aria-selected="false">Slots</button>
-          <button class="chip" data-filter="table" role="tab" aria-selected="false">Table</button>
-          <button class="chip" data-filter="instant" role="tab" aria-selected="false">Instant</button>
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="arcade" role="tab" aria-selected="false">Arcade</button>
+          <button class="filter-btn" data-filter="puzzle" role="tab" aria-selected="false">Puzzle</button>
+          <button class="filter-btn" data-filter="instant" role="tab" aria-selected="false">Instant</button>
         </div>
         <div class="games-grid" id="gamesGrid">
-          <article class="game" data-cat="slots" style="--g1:#f9e547;--g2:#7bd389">
+          <article class="game" data-cat="arcade" style="--g1:#f9e547;--g2:#7bd389">
             <span class="badge hot">HOT</span><div class="game-art">🍋</div>
-            <h3>Lemon Rush</h3><p>5 reels · 25 lines</p>
+            <h3>Lemon Rush</h3><p>Match-3 fruit</p>
           </article>
-          <article class="game" data-cat="slots" style="--g1:#ff6b6b;--g2:#ffd166">
+          <article class="game" data-cat="arcade" style="--g1:#ff6b6b;--g2:#ffd166">
             <span class="badge">NEW</span><div class="game-art">🍒</div>
-            <h3>Cherry Blast</h3><p>Cascading reels</p>
+            <h3>Cherry Blast</h3><p>Cascading fruit</p>
           </article>
-          <article class="game" data-cat="slots" style="--g1:#8ec5ff;--g2:#b892ff">
+          <article class="game" data-cat="arcade" style="--g1:#8ec5ff;--g2:#b892ff">
             <div class="game-art">💎</div>
-            <h3>Gem Vault</h3><p>Hold &amp; spin</p>
+            <h3>Gem Vault</h3><p>Gem collector</p>
           </article>
-          <article class="game" data-cat="table" style="--g1:#2ec4b6;--g2:#0f5132">
-            <div class="game-art">🃏</div>
-            <h3>Citrus 21</h3><p>Blackjack</p>
+          <article class="game" data-cat="puzzle" style="--g1:#2ec4b6;--g2:#0f5132">
+            <div class="game-art">🧩</div>
+            <h3>Citrus Match</h3><p>Memory puzzle</p>
           </article>
-          <article class="game" data-cat="table" style="--g1:#e63946;--g2:#1d1d1d">
+          <article class="game" data-cat="puzzle" style="--g1:#e63946;--g2:#1d1d1d">
             <span class="badge hot">HOT</span><div class="game-art">🎡</div>
-            <h3>Zest Wheel</h3><p>Roulette</p>
+            <h3>Zest Wheel</h3><p>Colour twister</p>
           </article>
           <article class="game" data-cat="instant" style="--g1:#ffd166;--g2:#f77f00">
-            <div class="game-art">🎰</div>
-            <h3>Lucky Scratch</h3><p>Scratch cards</p>
+            <div class="game-art">🍀</div>
+            <h3>Lucky Reveal</h3><p>Tap to reveal</p>
           </article>
           <article class="game" data-cat="instant" style="--g1:#06d6a0;--g2:#118ab2">
-            <span class="badge">NEW</span><div class="game-art">🎲</div>
-            <h3>Dice Drop</h3><p>Plinko-style</p>
+            <span class="badge">NEW</span><div class="game-art">🫐</div>
+            <h3>Berry Drop</h3><p>Bounce &amp; catch</p>
           </article>
-          <article class="game" data-cat="slots" style="--g1:#ffbe0b;--g2:#fb5607">
+          <article class="game" data-cat="arcade" style="--g1:#ffbe0b;--g2:#fb5607">
             <div class="game-art">7️⃣</div>
-            <h3>Triple Seven</h3><p>Classic 3-reel</p>
+            <h3>Triple Seven</h3><p>Classic fruit</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Bonuses -->
-    <section class="section" id="bonuses">
+    <!-- Rewards -->
+    <section class="section" id="rewards">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Free Coins, Always</span>
-          <h2>Bonuses that keep it fresh</h2>
+          <h2>Rewards that keep it fresh</h2>
         </div>
         <div class="cards">
           <div class="card">
             <div class="card-ico">🎁</div>
-            <h3>Welcome Bonus</h3>
+            <h3>Welcome Gift</h3>
             <p>Start with <strong>1,000,000 free coins</strong> the moment you join.</p>
           </div>
           <div class="card">
@@ -200,8 +200,8 @@
           </div>
           <div class="card">
             <div class="card-ico">👑</div>
-            <h3>VIP Club</h3>
-            <p>Level up to unlock exclusive games, bigger bonuses and badges.</p>
+            <h3>Fan Club</h3>
+            <p>Level up to unlock exclusive games, bigger rewards and badges.</p>
           </div>
         </div>
       </div>
@@ -216,8 +216,8 @@
         </div>
         <ol class="steps">
           <li><span class="step-n">1</span><h3>Sign up free</h3><p>Create an account in seconds with email or social login.</p></li>
-          <li><span class="step-n">2</span><h3>Get your coins</h3><p>Your welcome coins land instantly. Top up with free daily bonuses.</p></li>
-          <li><span class="step-n">3</span><h3>Play &amp; compete</h3><p>Spin, deal and climb the leaderboards with friends worldwide.</p></li>
+          <li><span class="step-n">2</span><h3>Get your coins</h3><p>Your welcome coins land instantly. Top up with free daily rewards.</p></li>
+          <li><span class="step-n">3</span><h3>Play &amp; compete</h3><p>Play, match and climb the leaderboards with friends worldwide.</p></li>
         </ol>
       </div>
     </section>
@@ -231,7 +231,7 @@
         </div>
         <div class="quotes">
           <figure class="quote"><div class="stars">★★★★★</div><blockquote>“The daily streak keeps me coming back. Such a chill way to unwind.”</blockquote><figcaption>— Example Player</figcaption></figure>
-          <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Love that it's just for fun. The lemon slot animations are so satisfying.”</blockquote><figcaption>— Example Player</figcaption></figure>
+          <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Love that it's just for fun. The lemon game animations are so satisfying.”</blockquote><figcaption>— Example Player</figcaption></figure>
           <figure class="quote"><div class="stars">★★★★★</div><blockquote>“Playing tournaments with my friends every weekend. Great vibes.”</blockquote><figcaption>— Example Player</figcaption></figure>
         </div>
       </div>
@@ -247,15 +247,15 @@
         <div class="faq">
           <details>
             <summary>Is le3o9 really free?</summary>
-            <p>Yes. le3o9 is 100% free to play. You get free coins when you join and can collect more through hourly and daily bonuses.</p>
+            <p>Yes. le3o9 is 100% free to play. You get free coins when you join and can collect more through hourly and daily rewards.</p>
           </details>
           <details>
             <summary>Can I win real money?</summary>
-            <p>No. le3o9 is a social casino for entertainment only. Virtual coins have no real-world value and cannot be exchanged, redeemed or cashed out for money or prizes.</p>
+            <p>No. le3o9 is a free game for entertainment only. Virtual coins have no real-world value and cannot be exchanged or redeemed for money or prizes.</p>
           </details>
           <details>
             <summary>Who can play?</summary>
-            <p>le3o9 is intended for adults aged 18 and over. Please check that social casino games are permitted where you live.</p>
+            <p>le3o9 is intended for adults aged 18 and over. Please check that online games like this are permitted where you live.</p>
           </details>
           <details>
             <summary>Which devices are supported?</summary>
@@ -295,11 +295,11 @@
     <div class="container footer-grid">
       <div>
         <a href="#top" class="logo"><span class="logo-mark">🍋</span><span class="logo-text">le3o9</span></a>
-        <p class="muted">The freshest free-to-play social casino on the web.</p>
+        <p class="muted">The freshest free-to-play fruit arcade on the web.</p>
       </div>
       <div>
         <h4>Play</h4>
-        <a href="#games">Games</a><a href="#bonuses">Bonuses</a><a href="#play">Free Spin</a>
+        <a href="#games">Games</a><a href="#rewards">Rewards</a><a href="#play">Try It Free</a>
       </div>
       <div>
         <h4>Company</h4>
@@ -311,7 +311,7 @@
       </div>
     </div>
     <div class="container disclaimer">
-      <p><strong>18+ only.</strong> le3o9 is a social casino intended for entertainment purposes only. No real-money gambling is offered and no purchase is necessary. Virtual coins have no monetary value and cannot be redeemed for cash or prizes. Practice or success at social casino gaming does not imply future success at real-money gambling.</p>
+      <p><strong>18+ only.</strong> le3o9 is a free online game intended for entertainment purposes only. No real money is involved and no purchase is necessary. Virtual coins have no monetary value and cannot be redeemed for cash or prizes.</p>
       <p>© <span id="year"></span> le3o9. All rights reserved.</p>
     </div>
   </footer>
